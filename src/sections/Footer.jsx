@@ -112,7 +112,7 @@ export default function Footer({ onTop, onOpenPage = () => {}, compact = false }
               className="footer-bank group block"
               style={glass({ padding: '18px', textAlign: 'right', cursor: 'pointer' })}>
               <div className="mb-2 flex items-center justify-between">
-                <span style={{ color: 'var(--ink)', fontWeight: 500, fontSize: '14px' }}>تسوّق وادعم الأثر</span>
+                <span style={{ color: 'var(--ink)', fontWeight: 500, fontSize: '14px' }}>المتجر الإلكتروني</span>
                 <span className="transition-transform duration-300 group-hover:-translate-x-1" style={{
                   width: '34px', height: '34px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center',
                   background: 'linear-gradient(135deg, #ef9122 0%, #c9760f 100%)', boxShadow: '0 0 12px rgba(239,145,34,0.45)' }}>
